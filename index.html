@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101828"><meta name="description" content="Tellnet — one platform for everyday digital tools.">
+  <title>Tellnet — Tools that move you forward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Tellnet home"><span class="brand-mark">t</span><span>tellnet</span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#home" data-page="home"><span>⌂</span> Overview</a>
+        <a class="nav-link" href="#tools" data-page="tools"><span>▦</span> All tools <small>12</small></a>
+        <a class="nav-link" href="#history" data-page="history"><span>↗</span> Usage history</a>
+        <a class="nav-link" href="#admin" data-page="admin" id="adminNav" hidden><span>⚙</span> Super Admin</a>
+      </nav>
+      <div class="workspace-label category-label">CATEGORIES</div>
+      <nav class="side-nav category-nav">
+        <a class="nav-link" href="#tools" data-category="Productivity"><span>◷</span> Productivity</a>
+        <a class="nav-link" href="#tools" data-category="Documents"><span>▤</span> Documents</a>
+        <a class="nav-link" href="#tools" data-category="Design"><span>✳</span> Design</a>
+        <a class="nav-link" href="#tools" data-category="Utilities"><span>⌘</span> Utilities</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✦</div><strong>Need a hand?</strong><p>Our help centre is here when you need it.</p><a href="mailto:support@tellnet.example">Get support ↗</a></div>
+        <button class="profile" id="profileButton"><span class="avatar">G</span><span class="profile-copy"><strong id="profileName">Guest account</strong><small>Free workspace</small></span><span class="more">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div><div class="top-actions"><button class="icon-button" title="Notifications">♧</button><button class="credit-pill" id="topCredits"><span class="coin">✦</span><span id="creditCount">25</span> credits</button><button class="upgrade-button" id="addCreditsTop">Get credits <span>＋</span></button></div></header>
+
+      <section class="page active" id="page-home">
+        <div class="welcome-row"><div><div class="eyebrow"><span class="live-dot"></span> YOUR DIGITAL WORKSPACE</div><h1>Make room for <span>better work.</span></h1><p class="subheading">The tools you need, all in one place. What would you like to get done today?</p></div><div class="date-chip">✧ &nbsp; Your workspace</div></div>
+        <div class="hero-card"><div class="hero-content"><div class="hero-kicker">THE TELLNET TOOLKIT</div><h2>Less switching.<br><em>More getting done.</em></h2><p>Discover simple, powerful tools designed to make everyday tasks feel effortless.</p><button class="hero-button" data-goto="tools">Explore all tools <span>→</span></button></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orb orb-main">t<span>✦</span></div><div class="float-card float-a">✎ <small>Write</small></div><div class="float-card float-b">▧ <small>Create</small></div><div class="float-card float-c">⌘ <small>Simplify</small></div><div class="sparkle s1">✦</div><div class="sparkle s2">✧</div></div></div>
+        <div class="section-heading"><div><div class="eyebrow muted">QUICK ACCESS</div><h2>Jump right in</h2></div><a class="text-link" href="#tools" data-goto="tools">View all tools <span>→</span></a></div>
+        <div class="tool-grid featured-grid" id="featuredGrid"></div>
+        <div class="lower-grid"><div class="panel usage-panel"><div class="panel-heading"><div><div class="eyebrow muted">YOUR ACTIVITY</div><h3>Usage overview</h3></div><span class="period-label">This workspace</span></div><div class="usage-stats"><div><strong id="usedCount">0</strong><span>Tools used</span></div><div><strong id="spentCount">0</strong><span>Credits spent</span></div><div><strong id="balanceCount">25</strong><span>Credits left</span></div></div><div class="usage-track"><span id="usageBar"></span></div><div class="usage-foot"><span>Credits used</span><strong id="usagePercent">0%</strong></div></div><div class="panel credit-panel"><div class="credit-panel-icon">✦</div><div><div class="eyebrow muted">KEEP YOUR FLOW</div><h3>Need more credits?</h3><p>Top up your balance and keep your favourite tools close.</p><button class="dark-button" id="addCreditsPanel">Explore credit packs <span>→</span></button></div></div></div>
+      </section>
+
+      <section class="page" id="page-tools"><div class="page-heading"><div><div class="eyebrow muted">THE TOOLKIT</div><h1>Find your <span>next tool.</span></h1><p class="subheading">A growing collection of useful tools for work and everyday life.</p></div><div class="result-count" id="resultCount">12 tools</div></div><div class="filter-bar"><div class="search-box"><span>⌕</span><input id="toolSearch" type="search" placeholder="Search tools..." aria-label="Search tools"></div><div class="filter-chips" id="filterChips"><button class="chip selected" data-filter="All">All tools</button><button class="chip" data-filter="Productivity">Productivity</button><button class="chip" data-filter="Documents">Documents</button><button class="chip" data-filter="Design">Design</button><button class="chip" data-filter="Utilities">Utilities</button></div></div><div class="tool-grid all-tools-grid" id="allToolsGrid"></div></section>
+
+      <section class="page" id="page-history"><div class="page-heading"><div><div class="eyebrow muted">YOUR WORKSPACE</div><h1>Usage <span>history.</span></h1><p class="subheading">A record of the tools you've tried in this browser.</p></div></div><div class="panel history-panel"><div class="history-head"><h3>Recent activity</h3><span class="period-label">Local demo data</span></div><div id="historyList" class="history-list"></div></div></section>
+
+      <section class="page" id="page-admin">
+        <div class="page-heading"><div><div class="eyebrow muted">OWNER CONTROL CENTER</div><h1>Super Admin <span>dashboard.</span></h1><p class="subheading">Manage Tellnet customers, credits and workspace access.</p></div><button class="secondary-action" id="adminRefresh">↻ Refresh</button></div>
+        <div class="admin-stat-grid" id="adminStats"><div class="admin-stat"><small>Customers</small><strong>—</strong></div><div class="admin-stat"><small>Active customers</small><strong>—</strong></div><div class="admin-stat"><small>Credits outstanding</small><strong>—</strong></div><div class="admin-stat"><small>Tool runs</small><strong>—</strong></div></div>
+        <div class="panel admin-customers"><div class="admin-panel-head"><div><div class="eyebrow muted">CUSTOMER MANAGEMENT</div><h3>All customers</h3></div><input id="adminSearch" class="admin-search" type="search" placeholder="Search name or email"></div>
+          <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Customer</th><th>Credits</th><th>Status</th><th>Joined</th><th>Actions</th></tr></thead><tbody id="adminCustomers"><tr><td colspan="5">Loading customer records…</td></tr></tbody></table></div>
+          <p class="admin-footnote">Credit changes are recorded in the transaction ledger. Suspended customers lose access to their wallet and usage data in Tellnet.</p>
+        </div>
+        <div class="admin-note">Payment processing, paid credit top-ups, API tool execution and production hosting are not connected yet. Do not accept real payments until those server-side integrations are implemented.</div>
+      </section>
+
+      <footer class="footer"><span>© 2026 Tellnet. Built for better work.</span><div><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="mailto:support@tellnet.example">Support</a></div></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="app.js"></script>
+  <script src="auth.js"></script>
+  <script src="admin.js"></script>
+</body></html>
